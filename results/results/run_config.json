@@ -1,0 +1,17 @@
+{
+  "data_dir": "/kaggle/input/competitions/ieee-fraud-detection",
+  "out_dir": "/kaggle/working/results",
+  "sample_frac": 0.1,
+  "window_days": 30,
+  "init_windows": 2,
+  "label_delay": 0,
+  "alert_rate": 0.01,
+  "use_identity": false,
+  "fast": true,
+  "skip_shap": true,
+  "seed": 42,
+  "rows": 58967,
+  "n_features": 392,
+  "n_windows": 6,
+  "runtime_sec": 208.5
+}
